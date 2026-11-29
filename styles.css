@@ -438,44 +438,4 @@ a{color:inherit;text-decoration:none}
   .beans__copy{transform:none!important;will-change:auto}
 }
 
-/* ---------------- pour overlay (iced drinks + brownie) ---------------- */
-.product__media .pour-hand{
-  position:absolute;
-  left:50%;
-  top:-11%;
-  width:38%;
-  height:auto;
-  z-index:3;
-  pointer-events:none;
-  opacity:0;
-  transform:translateX(-24.7%);
-  filter:drop-shadow(0 14px 18px rgba(58,33,25,.16));
-  will-change:transform,opacity;
-}
-.product__media .pour-pool{
-  position:absolute;
-  left:50%;
-  top:62%;
-  width:30%;
-  height:7%;
-  z-index:2;
-  border-radius:50%;
-  pointer-events:none;
-  opacity:0;
-  transform:translate(-50%,-50%) scale(.3);
-  background:radial-gradient(ellipse at center,rgba(58,33,25,.85),rgba(58,33,25,.4) 55%,rgba(58,33,25,0) 78%);
-  filter:blur(2px);
-}
-#p1 .pour-hand{top:-12%;width:32%}
-#p1 .pour-pool{display:none}
-#p2 .pour-hand{top:-12%;width:32%}
-#p2 .pour-pool{display:none}
-#p3 .pour-hand{top:-11%;width:38%}
-#p3 .pour-pool{top:62%}
 
-@media (prefers-reduced-motion:reduce){
-  .product__media .pour-hand{opacity:1;transform:translateX(-24.7%)}
-  .product__media .pour-pool{opacity:1;transform:translate(-50%,-50%) scale(1)}
-}
-.shot-mode .product__media .pour-hand{opacity:1;transform:translateX(-24.7%)}
-.shot-mode .product__media .pour-pool{opacity:1;transform:translate(-50%,-50%) scale(1)}
